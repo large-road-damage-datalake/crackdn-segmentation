@@ -2,7 +2,7 @@
 
 ## Overview
 
-CrackDN segmentation is a task-specific package derived from the SematicSeg_Dataset subset of CrackDataset_DL_HY.
+CrackDN (`SematicSeg_Dataset` subset of `CrackDataset_DL_HY`, released by the Wei Li Research Team at Chang'an University) is a pixel-level pavement crack segmentation dataset collected in China.
 
 - Task: segmentation
 - Images: 468
@@ -10,7 +10,7 @@ CrackDN segmentation is a task-specific package derived from the SematicSeg_Data
 - Classes: 1 (crack)
 - Annotation format: paired PNG masks
 
-This package targets pixelwise pavement crack detection and preserves source publication context.
+The `SematicSeg_Dataset` release contains 468 matched image-mask pairs (`1280x960`), plus 2 additional `.jpg`/`.png` pairs (`29407` and `32791`) placed inside the `Labels/` folder rather than `Original Image/`.
 
 ## Source Dataset
 

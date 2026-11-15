@@ -4,7 +4,7 @@
     "id": "crackdn-segmentation",
     "name": "CrackDN",
     "short_name": "crackdn-seg",
-    "description": "Segmentation packaging of CrackDN (CrackDataset_DL_HY), with pixel-level pavement crack masks.",
+    "description": "CrackDN (SematicSeg_Dataset subset of CrackDataset_DL_HY) is a pixel-level pavement crack segmentation dataset collected in China with a vehicle-mounted inspection system.",
     "year": 2020
   },
   "project_context": {
@@ -24,7 +24,7 @@
     "task_subtype": "semantic_segmentation"
   },
   "imaging_setup": {
-    "camera": "Vehicle-mounted pavement imaging setup",
+    "camera": "Vehicle-mounted automatic data collection system",
     "camera_viewpoint": [
       "top-down"
     ],
@@ -40,7 +40,7 @@
     ],
     "resolution_by_country": [
       {
-        "name": "Canada",
+        "name": "China",
         "resolutions": [
           "1280x960"
         ],
@@ -106,8 +106,8 @@
     "n_images_with_annotations": 468,
     "average_annotations_per_image": 4.882478632478633,
     "dataset_size": "215.80 MB",
-    "dataset_size_bytes": 226285529,
-    "dataset_file_count": 941,
+    "dataset_size_bytes": 226285485,
+    "dataset_file_count": 940,
     "image_format": "png_masks",
     "class_distribution": {
       "crack": 2285
@@ -119,51 +119,56 @@
         "n_images_with_annotations": 468,
         "annotation_coverage": 1.0,
         "dataset_size": "215.80 MB",
-        "dataset_size_bytes": 226285529,
-        "dataset_file_count": 941
+        "dataset_size_bytes": 226285485,
+        "dataset_file_count": 940,
+        "annotated": true
       }
+    },
+    "n_images_in_annotated_splits": 468,
+    "integrity": {
+      "annotation_files_without_image": 4
     }
   },
   "geographic_coverage": {
     "countries": [
       {
-        "name": "Canada",
+        "name": "China",
         "image_count": 468,
         "annotated_image_count": 468,
         "annotation_coverage": 1.0
       }
     ],
-    "temporal_scope": "Published 2020"
+    "temporal_scope": "Published 2020 (dataset repository v1.0 dated 2020-06-29)"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level masks released in source segmentation subset",
+    "annotation_quality": "Pixel-level binary crack masks released in the SematicSeg_Dataset subset of CrackDataset_DL_HY (468 matched image-mask pairs; the source Labels/ directory also contains 2 misplaced .jpg images, 29407.jpg and 32791.jpg, alongside their .png masks 29407.png and 32791.png).",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published research dataset"
   },
   "authors": [
     {
       "name": "Ju Huyan",
-      "affiliation": "University of Waterloo",
+      "affiliation": "Centre for Pavement and Transportation Technology (CPATT), Department of Civil and Environmental Engineering, University of Waterloo, Waterloo, Canada",
       "role": "Dataset Creator"
     },
     {
       "name": "Wei Li",
-      "affiliation": "Chang'an University",
+      "affiliation": "School of Information Engineering, Chang'an University, Xi'an, China",
       "role": "Dataset Creator"
     },
     {
       "name": "Susan Tighe",
-      "affiliation": "University of Waterloo",
+      "affiliation": "Centre for Pavement and Transportation Technology (CPATT), Department of Civil and Environmental Engineering, University of Waterloo, Waterloo, Canada",
       "role": "Dataset Creator"
     },
     {
       "name": "Zhengchao Xu",
-      "affiliation": "Chang'an University",
+      "affiliation": "School of Information Engineering, Chang'an University, Xi'an, China",
       "role": "Dataset Creator"
     },
     {
       "name": "Junzhi Zhai",
-      "affiliation": "Chang'an University",
+      "affiliation": "School of Information Engineering, Chang'an University, Xi'an, China",
       "role": "Dataset Creator"
     }
   ],
@@ -175,14 +180,14 @@
     "homepage": "https://github.com/juhuyan/CrackDataset_DL_HY/tree/master/SematicSeg_Dataset"
   },
   "citation": {
-    "bibtex": "@article{huyan2020crackunet,\n  title = {CrackU-net: A novel deep convolutional neural network for pixelwise pavement crack detection},\n  author = {Huyan, Ju and Li, Wei and Tighe, Susan and Xu, Zhengchao and Zhai, Junzhi},\n  journal = {Structural Control and Health Monitoring},\n  volume = {27},\n  number = {8},\n  year = {2020},\n  doi = {10.1002/stc.2551}\n}"
+    "bibtex": "@article{huyan2020crackunet,\n  title = {CrackU-net: A novel deep convolutional neural network for pixelwise pavement crack detection},\n  author = {Huyan, Ju and Li, Wei and Tighe, Susan and Xu, Zhengchao and Zhai, Junzhi},\n  journal = {Structural Control and Health Monitoring},\n  volume = {27},\n  number = {8},\n  pages = {e2551},\n  year = {2020},\n  doi = {10.1002/stc.2551}\n}\n\n@article{huyan2019detection,\n  title = {Detection of sealed and unsealed cracks with complex backgrounds using deep convolutional neural network},\n  author = {Huyan, Ju and Li, Wei and Tighe, Susan and Zhai, Junzhi and Xu, Zhengchao and Chen, Yao},\n  journal = {Automation in Construction},\n  volume = {107},\n  pages = {102946},\n  year = {2019},\n  doi = {10.1016/j.autcon.2019.102946}\n}"
   },
   "tags": [
     "segmentation",
     "pavement-crack",
     "crackdn",
     "png-masks",
-    "canada",
+    "china",
     "top-down"
   ],
   "source_publication": {
