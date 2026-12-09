@@ -141,7 +141,7 @@
     "temporal_scope": "Published 2020 (dataset repository v1.0 dated 2020-06-29)"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level binary crack masks released in the SematicSeg_Dataset subset of CrackDataset_DL_HY (468 matched image-mask pairs; the source Labels/ directory also contains 2 misplaced .jpg images, 29407.jpg and 32791.jpg, alongside their .png masks 29407.png and 32791.png).",
+    "annotation_quality": "Pixel-level binary crack masks released in the SematicSeg_Dataset subset of CrackDataset_DL_HY (468 matched image-mask pairs).",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published research dataset"
   },

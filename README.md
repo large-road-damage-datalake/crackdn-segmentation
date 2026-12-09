@@ -10,7 +10,7 @@ CrackDN (`SematicSeg_Dataset` subset of `CrackDataset_DL_HY`, released by the We
 - Classes: 1 (crack)
 - Annotation format: paired PNG masks
 
-The `SematicSeg_Dataset` release contains 468 matched image-mask pairs (`1280x960`), plus 2 additional `.jpg`/`.png` pairs (`29407` and `32791`) placed inside the `Labels/` folder rather than `Original Image/`.
+The `SematicSeg_Dataset` release contains 468 matched image-mask pairs (`1280x960`).
 
 ## Source Dataset
 
