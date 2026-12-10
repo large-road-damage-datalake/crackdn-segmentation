@@ -144,6 +144,21 @@
       "annotation_files_without_image": 4
     }
   },
+  "image_overlap": {
+    "n_unique_images": 99,
+    "rule": "Copies, resized copies and crops of an image in another LRDDB package count once, in the package that holds the original.",
+    "audit_date": "2026-12-10",
+    "counted_elsewhere": [
+      {
+        "dataset": "crackdn-object-detection",
+        "n_images": 369,
+        "relation": "copies",
+        "detail": "Byte-identical to images in the CrackDN detection package."
+      }
+    ],
+    "duplicate_files": 0,
+    "reused_by": []
+  },
   "geographic_coverage": {
     "countries": [
       {

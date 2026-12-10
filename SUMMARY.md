@@ -9,3 +9,7 @@
 
 Primary reference:
 - DOI: 10.1002/stc.2551
+
+## Notes
+
+- 369 of the 468 images are byte-identical to images in the CrackDN object detection package. LRDDB image totals count them there, so this package adds 99 unique images.
